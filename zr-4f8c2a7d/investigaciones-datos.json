@@ -1,14 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-27",
   "method": "Sitios públicos dirigidos + coincidencias exactas únicas de OpenStreetMap. No se infiere la ausencia de páginas o necesidades comerciales.",
   "openStreetMap": {
-    "status": "complete",
-    "updatedAt": "2026-11-24",
-    "successfulGroups": 4,
+    "status": "partial",
+    "updatedAt": "2026-11-27",
+    "successfulGroups": 2,
     "totalGroups": 4,
     "matchedBusinesses": 3,
-    "warnings": []
+    "warnings": [
+      "group 3: overpass.private.coffee: The read operation timed out; overpass-api.de: HTTP Error 502: Bad Gateway; lz4.overpass-api.de: HTTP Error 502: Bad Gateway",
+      "group 4: overpass.private.coffee: The read operation timed out; overpass-api.de: The read operation timed out; lz4.overpass-api.de: HTTP Error 502: Bad Gateway"
+    ]
   },
   "records": [
     {
@@ -108,7 +111,7 @@
       "evidenceUrls": [
         "https://www.openstreetmap.org/node/12469723401"
       ],
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-27",
       "basis": "Coincidencia única del nombre exacto normalizado dentro de Ushuaia, en OpenStreetMap."
     },
     {
@@ -177,7 +180,7 @@
       "evidenceUrls": [
         "https://www.openstreetmap.org/node/3185215463"
       ],
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-27",
       "basis": "Coincidencia única del nombre exacto normalizado dentro de Ushuaia, en OpenStreetMap."
     },
     {
